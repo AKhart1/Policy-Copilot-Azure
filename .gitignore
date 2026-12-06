@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# .gitignore
+.venv/
+__pycache__/
+*.pyc
+.env
+*.egg-info/
+infra/**/*.json
+!infra/bicepconfig.json
+image.tar
+whatif.txt
+comment.md
